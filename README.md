@@ -20,15 +20,19 @@ I build the data and AI infrastructure revenue teams run on: warehouses, attribu
 ### ~/ featured work
 
 <p>
-<a href="https://marcturtal.com/work/revenue-warehouse/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work/revenue-warehouse-dark.svg"><img src="assets/work/revenue-warehouse-light.svg" alt="A revenue source of truth in 8 weeks. A$1.07M+ running cash tracked 1:1. Read the case study." width="49%" title="A revenue source of truth in 8 weeks"></picture></a>
+<a href="https://marcturtal.com/work/revenue-warehouse/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work/revenue-warehouse-dark.svg"><img src="assets/work/revenue-warehouse-light.svg" alt="A revenue source of truth in 8 weeks. A$1.66M+ running cash tracked 1:1. Read the case study." width="49%" title="A revenue source of truth in 8 weeks"></picture></a>
 <a href="https://marcturtal.com/work/dm-attribution/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work/dm-attribution-dark.svg"><img src="assets/work/dm-attribution-light.svg" alt="The revenue the founder could not see. A$208k newly attributed to outbound DMs. Read the case study." width="49%" title="The revenue the founder could not see"></picture></a>
 </p>
 <p>
 <a href="https://marcturtal.com/work/ai-operations-layer/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work/ai-operations-layer-dark.svg"><img src="assets/work/ai-operations-layer-light.svg" alt="The warehouse starts running the operation. 99 of 226 sales calls found unrecorded. Read the case study." width="49%" title="The warehouse starts running the operation"></picture></a>
-<a href="https://marcturtal.com/work/call-grading/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work/call-grading-dark.svg"><img src="assets/work/call-grading-light.svg" alt="Every sales call graded, with receipts. 86.6 vs 54.2 avg score, calls won vs lost. Read the case study." width="49%" title="Every sales call graded, with receipts"></picture></a>
+<a href="https://marcturtal.com/work/call-grading/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work/call-grading-dark.svg"><img src="assets/work/call-grading-light.svg" alt="Every sales call graded, with receipts. 79.4 vs 63.2 avg score, calls won vs lost. Read the case study." width="49%" title="Every sales call graded, with receipts"></picture></a>
+</p>
+<p>
+<a href="https://marcturtal.com/work/lead-response/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work/lead-response-dark.svg"><img src="assets/work/lead-response-light.svg" alt="A second client, live in three days. 3 days ask to live, for a second client. Read the case study." width="49%" title="A second client, live in three days"></picture></a>
+<a href="https://marcturtal.com/work/webinar-attribution/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work/webinar-attribution-dark.svg"><img src="assets/work/webinar-attribution-light.svg" alt="One link per person, every seat traced. 32 vs 4 sales calls booked vs the one before. Read the case study." width="49%" title="One link per person, every seat traced"></picture></a>
 </p>
 
-<sub>Four case studies from one 2026 build for Company | Confidential. More on <a href="https://marcturtal.com/work/">marcturtal.com/work</a>.</sub>
+<sub>Six case studies from 2026 builds for Company | Confidential and a second client. More on <a href="https://marcturtal.com/work/">marcturtal.com/work</a>.</sub>
 
 ### ~/ track record
 
