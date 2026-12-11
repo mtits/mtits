@@ -8,6 +8,7 @@ so no image depends on a third-party badge service.
   to name the tools.
 - **UI icons** (globe, mail, LinkedIn, file, database, target, workflow, clipboard, plug) are from
   [Lucide](https://lucide.dev) (ISC licence).
-- **Text** is set in [Nunito](https://fonts.google.com/specimen/Nunito) and
-  [JetBrains Mono](https://www.jetbrains.com/lp/mono/) (both SIL Open Font License 1.1), converted to
+- **Text** is set in [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque),
+  [Plus Jakarta Sans](https://fonts.google.com/specimen/Plus+Jakarta+Sans) and
+  [JetBrains Mono](https://www.jetbrains.com/lp/mono/) (all SIL Open Font License 1.1), converted to
   outlines so it renders the same everywhere.

@@ -3,10 +3,10 @@
 I build the data and AI infrastructure revenue teams run on: warehouses, attribution, and AI access layers that let a founder ask their numbers a question in plain English. **12+ years** across fintech, e-commerce and SaaS. One person delivering team-level scope by working AI-native.
 
 <p>
-<a href="https://marcturtal.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact/website-dark.svg"><img src="assets/contact/website-light.svg" alt="marcturtal.com" width="162" height="38"></picture></a>
-<a href="https://www.linkedin.com/in/mturtal/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact/linkedin-dark.svg"><img src="assets/contact/linkedin-light.svg" alt="LinkedIn" width="114" height="38"></picture></a>
-<a href="mailto:contact@marcturtal.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact/email-dark.svg"><img src="assets/contact/email-light.svg" alt="contact@marcturtal.com" width="227" height="38"></picture></a>
-<a href="https://marcturtal.com/resume/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact/resume-dark.svg"><img src="assets/contact/resume-light.svg" alt="Request the resume" width="194" height="38"></picture></a>
+<a href="https://marcturtal.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact/website-dark.svg"><img src="assets/contact/website-light.svg" alt="marcturtal.com" width="168" height="38"></picture></a>
+<a href="https://www.linkedin.com/in/mturtal/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact/linkedin-dark.svg"><img src="assets/contact/linkedin-light.svg" alt="LinkedIn" width="115" height="38"></picture></a>
+<a href="mailto:contact@marcturtal.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact/email-dark.svg"><img src="assets/contact/email-light.svg" alt="contact@marcturtal.com" width="238" height="38"></picture></a>
+<a href="https://marcturtal.com/resume/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact/resume-dark.svg"><img src="assets/contact/resume-light.svg" alt="Request the resume" width="197" height="38"></picture></a>
 </p>
 
 ### ~/ what I build
@@ -46,27 +46,27 @@ I build the data and AI infrastructure revenue teams run on: warehouses, attribu
 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/_data-dark.svg"><img src="assets/stack/_data-light.svg" alt="data" width="54" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/postgresql-dark.svg"><img src="assets/stack/postgresql-light.svg" alt="PostgreSQL" width="132" height="36" title="PostgreSQL"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/supabase-dark.svg"><img src="assets/stack/supabase-light.svg" alt="Supabase" width="117" height="36" title="Supabase"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/python-dark.svg"><img src="assets/stack/python-light.svg" alt="Python" width="101" height="36" title="Python"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/typescript-dark.svg"><img src="assets/stack/typescript-light.svg" alt="TypeScript" width="123" height="36" title="TypeScript"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/postgresql-dark.svg"><img src="assets/stack/postgresql-light.svg" alt="PostgreSQL" width="135" height="36" title="PostgreSQL"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/supabase-dark.svg"><img src="assets/stack/supabase-light.svg" alt="Supabase" width="121" height="36" title="Supabase"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/python-dark.svg"><img src="assets/stack/python-light.svg" alt="Python" width="102" height="36" title="Python"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/typescript-dark.svg"><img src="assets/stack/typescript-light.svg" alt="TypeScript" width="127" height="36" title="TypeScript"></picture>
 </p>
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/_ai-dark.svg"><img src="assets/stack/_ai-light.svg" alt="ai" width="38" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/claude-code-dark.svg"><img src="assets/stack/claude-code-light.svg" alt="Claude Code" width="136" height="36" title="Claude Code"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/mcp-dark.svg"><img src="assets/stack/mcp-light.svg" alt="MCP" width="84" height="36" title="MCP"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/gemini-dark.svg"><img src="assets/stack/gemini-light.svg" alt="Gemini" width="99" height="36" title="Gemini"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/claude-code-dark.svg"><img src="assets/stack/claude-code-light.svg" alt="Claude Code" width="142" height="36" title="Claude Code"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/mcp-dark.svg"><img src="assets/stack/mcp-light.svg" alt="MCP" width="85" height="36" title="MCP"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/gemini-dark.svg"><img src="assets/stack/gemini-light.svg" alt="Gemini" width="101" height="36" title="Gemini"></picture>
 </p>
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/_automation-dark.svg"><img src="assets/stack/_automation-light.svg" alt="automation" width="103" height="36"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/n8n-dark.svg"><img src="assets/stack/n8n-light.svg" alt="n8n" width="78" height="36" title="n8n"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/zapier-dark.svg"><img src="assets/stack/zapier-light.svg" alt="Zapier" width="95" height="36" title="Zapier"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/hubspot-dark.svg"><img src="assets/stack/hubspot-light.svg" alt="HubSpot" width="112" height="36" title="HubSpot"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/zapier-dark.svg"><img src="assets/stack/zapier-light.svg" alt="Zapier" width="96" height="36" title="Zapier"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/hubspot-dark.svg"><img src="assets/stack/hubspot-light.svg" alt="HubSpot" width="114" height="36" title="HubSpot"></picture>
 </p>
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/_web-dark.svg"><img src="assets/stack/_web-light.svg" alt="web" width="46" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/php-dark.svg"><img src="assets/stack/php-light.svg" alt="PHP" width="82" height="36" title="PHP"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/vue-dark.svg"><img src="assets/stack/vue-light.svg" alt="Vue" width="78" height="36" title="Vue"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/php-dark.svg"><img src="assets/stack/php-light.svg" alt="PHP" width="81" height="36" title="PHP"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/vue-dark.svg"><img src="assets/stack/vue-light.svg" alt="Vue" width="79" height="36" title="Vue"></picture>
 </p>
 
 ### ~/ writing
